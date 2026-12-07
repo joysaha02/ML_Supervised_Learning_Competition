@@ -1,0 +1,19 @@
+# Course data and materials: redistribution is not permitted by the competition terms
+public_data/
+public_data.zip
+test-input-data/
+test-input-data.zip
+ML_Supervised_Learning_Challenge.pdf
+cs5361_challenge_baseline.ipynb
+
+# Outputs derived from the (hidden) validation/test data
+**/task*_predictions.csv
+**/submission.zip
+*.npy
+
+# Tool and OS clutter
+**/catboost_info/
+**/__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
