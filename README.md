@@ -1,4 +1,4 @@
-# Supervised Learning Challenge — 3rd place (0.9453)
+# Supervised Learning Challenge — (Score: 0.9453)
 
 My final solution to the CS 5361/6361 (UTEP, Fall 2026) Supervised Learning Challenge on CodaBench:
 three anonymized tabular prediction tasks, scored together. **Final test score 0.9453, 3rd place.**
